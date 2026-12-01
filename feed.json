@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T19:33:03.831462+00:00",
+  "generated_at": "2026-12-01T00:21:33.158543+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 7,
+      "item_count": 9,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,79 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-11-29T19:33:03.831462+00:00",
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50701553",
+      "metrics": {
+        "comments": 0.0,
+        "points": 3.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://github.com/massdriver-cloud/iac-bench",
+      "published_at": "2026-11-30T16:02:11+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: LLM evaluation"
+      ],
+      "source": "Hacker News",
+      "source_id": "50701553",
+      "summary": "Public Hacker News discussion linking to github.com.",
+      "title": "Show HN: Iac-bench – a benchmarking framework for LLMs on OpenTofu generation",
+      "url": "https://news.ycombinator.com/item?id=50701553"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50700210",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://github.com/federicolucca/hexfolk",
+      "published_at": "2026-11-30T14:21:00+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50700210",
+      "summary": "Public Hacker News discussion linking to github.com.",
+      "title": "Show HN: Hexfolk – a deterministic hex strategy game for benchmarking AI agents",
+      "url": "https://news.ycombinator.com/item?id=50700210"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50697662",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next/discussions/84",
+      "published_at": "2026-11-30T09:32:34+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50697662",
+      "summary": "Public Hacker News discussion linking to huggingface.co.",
+      "title": "Ryzen AI Max+ Pro 495 192GB: Qwen Q6,249K Context Benchmark,ROCm and Mem Results",
+      "url": "https://news.ycombinator.com/item?id=50697662"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50664036",
       "metrics": {
@@ -37,7 +109,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-11-29T19:33:03.831462+00:00",
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50655285",
       "metrics": {
@@ -61,7 +133,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-11-29T19:33:03.831462+00:00",
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50639601",
       "metrics": {
@@ -85,7 +157,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-11-29T19:33:03.831462+00:00",
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50634177",
       "metrics": {
@@ -109,7 +181,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-11-29T19:33:03.831462+00:00",
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50630230",
       "metrics": {
@@ -133,7 +205,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-11-29T19:33:03.831462+00:00",
+      "discovered_at": "2026-12-01T00:21:33.158543+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50625943",
       "metrics": {
@@ -152,30 +224,6 @@
       "summary": "Public Hacker News discussion linking to benchmarkrouter.newmeasure.ai.",
       "title": "Show HN: Run LLM Benchmarks at 1/10th of the cost",
       "url": "https://news.ycombinator.com/item?id=50625943"
-    },
-    {
-      "categories": [
-        "evaluation"
-      ],
-      "discovered_at": "2026-11-29T19:33:03.831462+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50608604",
-      "metrics": {
-        "comments": 6.0,
-        "points": 16.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://www.kradle.ai?1",
-      "published_at": "2026-11-23T07:39:04+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50608604",
-      "summary": "Public Hacker News discussion linking to www.kradle.ai.",
-      "title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft",
-      "url": "https://news.ycombinator.com/item?id=50608604"
     }
   ],
   "producer": "benchmark-social-signal",
