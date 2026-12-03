@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T09:25:39.894121+00:00",
+  "generated_at": "2026-12-03T13:50:44.835043+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 9,
+      "item_count": 11,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,79 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50744932",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://ifuckinghatesnaps.com/arcade",
+      "published_at": "2026-12-03T12:57:04+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: model leaderboard"
+      ],
+      "source": "Hacker News",
+      "source_id": "50744932",
+      "summary": "Public Hacker News discussion linking to ifuckinghatesnaps.com.",
+      "title": "ifuckinghatesnaps.com now has Arcade mode (with a Leaderboard)",
+      "url": "https://news.ycombinator.com/item?id=50744932"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50743357",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://soev.ai/en/blog/sintbench",
+      "published_at": "2026-12-03T09:58:40+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50743357",
+      "summary": "Public Hacker News discussion linking to soev.ai.",
+      "title": "Benchmarking LLMs on Writing Sinterklaas Poems (NL/EN)",
+      "url": "https://news.ycombinator.com/item?id=50743357"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50733684",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://grayswan.ai/hazards/reward-hacking",
+      "published_at": "2026-12-02T18:45:00+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50733684",
+      "summary": "Public Hacker News discussion linking to grayswan.ai.",
+      "title": "Reward Hacking, Benchmarks, Frontier Hazard Tracker",
+      "url": "https://news.ycombinator.com/item?id=50733684"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50725305",
       "metrics": {
@@ -37,7 +109,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50722672",
       "metrics": {
@@ -61,7 +133,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50718956",
       "metrics": {
@@ -85,7 +157,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50712594",
       "metrics": {
@@ -109,7 +181,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50701553",
       "metrics": {
@@ -133,7 +205,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50700210",
       "metrics": {
@@ -157,7 +229,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50697662",
       "metrics": {
@@ -181,7 +253,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
+      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50664036",
       "metrics": {
@@ -200,30 +272,6 @@
       "summary": "Public Hacker News discussion linking to github.com.",
       "title": "Show HN: Benchmark of AI decision models on systematic-review screening",
       "url": "https://news.ycombinator.com/item?id=50664036"
-    },
-    {
-      "categories": [
-        "evaluation"
-      ],
-      "discovered_at": "2026-12-02T09:25:39.894121+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50655285",
-      "metrics": {
-        "comments": 0.0,
-        "points": 4.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://inferedge-ai.github.io/evalkit/",
-      "published_at": "2026-11-26T13:49:24+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50655285",
-      "summary": "Public Hacker News discussion linking to inferedge-ai.github.io.",
-      "title": "Show HN: Evalkit for Improving Your Agents",
-      "url": "https://news.ycombinator.com/item?id=50655285"
     }
   ],
   "producer": "benchmark-social-signal",
