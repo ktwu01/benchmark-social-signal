@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T13:50:44.835043+00:00",
+  "generated_at": "2026-12-04T19:53:52.329645+00:00",
   "health": [
     {
       "error": null,
@@ -13,31 +13,55 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
-      "id": "hacker-news:50744932",
+      "id": "hacker-news:50763558",
       "metrics": {
         "comments": 0.0,
-        "points": 2.0,
+        "points": 1.0,
         "submissions": 1.0
       },
-      "primary_artifact_url": "https://ifuckinghatesnaps.com/arcade",
-      "published_at": "2026-12-03T12:57:04+00:00",
+      "primary_artifact_url": "https://youraitimelines.com/",
+      "published_at": "2026-12-04T17:03:17+00:00",
       "rationale": [
         "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: model leaderboard"
+        "Public Hacker News story matched query: AI benchmark"
       ],
       "source": "Hacker News",
-      "source_id": "50744932",
-      "summary": "Public Hacker News discussion linking to ifuckinghatesnaps.com.",
-      "title": "ifuckinghatesnaps.com now has Arcade mode (with a Leaderboard)",
-      "url": "https://news.ycombinator.com/item?id=50744932"
+      "source_id": "50763558",
+      "summary": "Public Hacker News discussion linking to youraitimelines.com.",
+      "title": "Show HN: YourAITimelines: AI and math timelines vs. public benchmarks",
+      "url": "https://news.ycombinator.com/item?id=50763558"
     },
     {
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50761710",
+      "metrics": {
+        "comments": 0.0,
+        "points": 3.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://news.northwestern.edu/stories/2026/11/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy",
+      "published_at": "2026-12-04T14:58:59+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50761710",
+      "summary": "Public Hacker News discussion linking to news.northwestern.edu.",
+      "title": "No AI apps met benchmarks for identifying concerning or benign lesions, study",
+      "url": "https://news.ycombinator.com/item?id=50761710"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50743357",
       "metrics": {
@@ -61,7 +85,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50733684",
       "metrics": {
@@ -85,7 +109,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50725305",
       "metrics": {
@@ -109,7 +133,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50722672",
       "metrics": {
@@ -133,7 +157,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50718956",
       "metrics": {
@@ -157,7 +181,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50712594",
       "metrics": {
@@ -181,7 +205,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50701553",
       "metrics": {
@@ -205,7 +229,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50700210",
       "metrics": {
@@ -229,7 +253,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
+      "discovered_at": "2026-12-04T19:53:52.329645+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50697662",
       "metrics": {
@@ -248,30 +272,6 @@
       "summary": "Public Hacker News discussion linking to huggingface.co.",
       "title": "Ryzen AI Max+ Pro 495 192GB: Qwen Q6,249K Context Benchmark,ROCm and Mem Results",
       "url": "https://news.ycombinator.com/item?id=50697662"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-03T13:50:44.835043+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50664036",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://github.com/SmartMobileHouse/clinical-trial-decision-lab",
-      "published_at": "2026-11-27T07:51:35+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50664036",
-      "summary": "Public Hacker News discussion linking to github.com.",
-      "title": "Show HN: Benchmark of AI decision models on systematic-review screening",
-      "url": "https://news.ycombinator.com/item?id=50664036"
     }
   ],
   "producer": "benchmark-social-signal",
