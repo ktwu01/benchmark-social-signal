@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T04:45:21.357443+00:00",
+  "generated_at": "2026-12-12T04:29:58.662520+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 20,
+      "item_count": 18,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,36 +13,60 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
-      "id": "hacker-news:50840872",
+      "id": "hacker-news:50855199",
       "metrics": {
-        "comments": 0.0,
+        "comments": 1.0,
         "points": 2.0,
         "submissions": 1.0
       },
-      "primary_artifact_url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
-      "published_at": "2026-12-10T17:05:11+00:00",
+      "primary_artifact_url": "https://benchy.lat/",
+      "published_at": "2026-12-11T16:23:26+00:00",
       "rationale": [
         "Attention signal only; not scientific-quality evidence",
         "Public Hacker News story matched query: AI benchmark"
       ],
       "source": "Hacker News",
-      "source_id": "50840872",
-      "summary": "Public Hacker News discussion linking to github.com.",
-      "title": "Show HN: An open database of 1,300 AI benchmarks for LLMs, agents and robots",
-      "url": "https://news.ycombinator.com/item?id=50840872"
+      "source_id": "50855199",
+      "summary": "Public Hacker News discussion linking to benchy.lat.",
+      "title": "A semantic language and execution engine for creating AI-benchmarks",
+      "url": "https://news.ycombinator.com/item?id=50855199"
     },
     {
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50854359",
+      "metrics": {
+        "comments": 4.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://continuo.fm/benchmark/",
+      "published_at": "2026-12-11T15:26:21+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50854359",
+      "summary": "Public Hacker News discussion linking to continuo.fm.",
+      "title": "Show HN: Multi-Mic Audio Mixing Benchmark",
+      "url": "https://news.ycombinator.com/item?id=50854359"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840628",
       "metrics": {
-        "comments": 34.0,
-        "points": 56.0,
+        "comments": 46.0,
+        "points": 80.0,
         "submissions": 1.0
       },
       "published_at": "2026-12-10T16:47:56+00:00",
@@ -60,7 +84,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840579",
       "metrics": {
@@ -84,7 +108,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50837255",
       "metrics": {
@@ -108,7 +132,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50833695",
       "metrics": {
@@ -132,7 +156,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50832927",
       "metrics": {
@@ -156,7 +180,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50819414",
       "metrics": {
@@ -180,7 +204,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50810149",
       "metrics": {
@@ -218,7 +242,7 @@
         "benchmark",
         "dataset"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50808656",
       "metrics": {
@@ -242,7 +266,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50808419",
       "metrics": {
@@ -266,7 +290,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50807491",
       "metrics": {
@@ -289,7 +313,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50801369",
       "metrics": {
@@ -313,7 +337,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50788588",
       "metrics": {
@@ -337,7 +361,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50787183",
       "metrics": {
@@ -361,7 +385,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50787103",
       "metrics": {
@@ -385,7 +409,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50786545",
       "metrics": {
@@ -409,7 +433,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
+      "discovered_at": "2026-12-12T04:29:58.662520+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50781708",
       "metrics": {
@@ -428,78 +452,6 @@
       "summary": "Public Hacker News discussion linking to ekamyth.ai.",
       "title": "Upto 5x verified outcomes vs. plain Claude Code – SWE Benchmark Verified",
       "url": "https://news.ycombinator.com/item?id=50781708"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50766453",
-      "metrics": {
-        "comments": 41.0,
-        "points": 77.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://artificialanalysis.ai/models/minimax-m4",
-      "published_at": "2026-12-04T20:35:27+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50766453",
-      "summary": "Public Hacker News discussion linking to artificialanalysis.ai.",
-      "title": "Minimax M4 Benchmarks on Artificial Analysis",
-      "url": "https://news.ycombinator.com/item?id=50766453"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50763558",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://youraitimelines.com/",
-      "published_at": "2026-12-04T17:03:17+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50763558",
-      "summary": "Public Hacker News discussion linking to youraitimelines.com.",
-      "title": "Show HN: YourAITimelines: AI and math timelines vs. public benchmarks",
-      "url": "https://news.ycombinator.com/item?id=50763558"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-11T04:45:21.357443+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50761710",
-      "metrics": {
-        "comments": 0.0,
-        "points": 3.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://news.northwestern.edu/stories/2026/11/ai-apps-that-analyze-photos-for-skin-cancer-fall-short-on-accuracy",
-      "published_at": "2026-12-04T14:58:59+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50761710",
-      "summary": "Public Hacker News discussion linking to news.northwestern.edu.",
-      "title": "No AI apps met benchmarks for identifying concerning or benign lesions, study",
-      "url": "https://news.ycombinator.com/item?id=50761710"
     }
   ],
   "producer": "benchmark-social-signal",
