@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T03:17:45.630358+00:00",
+  "generated_at": "2026-12-14T02:39:04.620761+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 19,
+      "item_count": 15,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,12 +13,36 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50880068",
+      "metrics": {
+        "comments": 2.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://gameslop.live/best-ai-model-for-games/",
+      "published_at": "2026-12-13T19:26:16+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50880068",
+      "summary": "Public Hacker News discussion linking to gameslop.live.",
+      "title": "Coding benchmark: one-shot remakes of Pac-Man and Asteroids in 3D",
+      "url": "https://news.ycombinator.com/item?id=50880068"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50864361",
       "metrics": {
         "comments": 23.0,
-        "points": 35.0,
+        "points": 36.0,
         "submissions": 1.0
       },
       "published_at": "2026-12-12T10:19:00+00:00",
@@ -36,7 +60,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50855199",
       "metrics": {
@@ -60,11 +84,11 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50854359",
       "metrics": {
-        "comments": 4.0,
+        "comments": 5.0,
         "points": 2.0,
         "submissions": 1.0
       },
@@ -84,7 +108,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840628",
       "metrics": {
@@ -107,7 +131,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840579",
       "metrics": {
@@ -131,7 +155,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50837255",
       "metrics": {
@@ -155,7 +179,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50833695",
       "metrics": {
@@ -179,7 +203,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50832927",
       "metrics": {
@@ -203,7 +227,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50819414",
       "metrics": {
@@ -227,7 +251,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50810149",
       "metrics": {
@@ -265,7 +289,7 @@
         "benchmark",
         "dataset"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50808656",
       "metrics": {
@@ -289,7 +313,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50808419",
       "metrics": {
@@ -313,7 +337,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50807491",
       "metrics": {
@@ -336,7 +360,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
+      "discovered_at": "2026-12-14T02:39:04.620761+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50801369",
       "metrics": {
@@ -355,126 +379,6 @@
       "summary": "Public Hacker News discussion linking to fidian.ai.",
       "title": "Benchmarking the Benchmarks",
       "url": "https://news.ycombinator.com/item?id=50801369"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50788588",
-      "metrics": {
-        "comments": 1.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://tryenzo.ai/benchmark",
-      "published_at": "2026-12-06T22:34:23+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50788588",
-      "summary": "Public Hacker News discussion linking to tryenzo.ai.",
-      "title": "Benchmarking 8 Mac dictation apps (149 runs): latency, error rate, CPU, RAM",
-      "url": "https://news.ycombinator.com/item?id=50788588"
-    },
-    {
-      "categories": [
-        "evaluation"
-      ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50787183",
-      "metrics": {
-        "comments": 0.0,
-        "points": 7.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://arxiv.org/abs/2612.03914",
-      "published_at": "2026-12-06T20:07:32+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: LLM evaluation"
-      ],
-      "source": "Hacker News",
-      "source_id": "50787183",
-      "summary": "Public Hacker News discussion linking to arxiv.org.",
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-      "url": "https://news.ycombinator.com/item?id=50787183"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50787103",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://github.com/moelsaka01/seniorgate",
-      "published_at": "2026-12-06T19:59:25+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50787103",
-      "summary": "Public Hacker News discussion linking to github.com.",
-      "title": "SeniorGate – pre-registered benchmark of \"senior engineer\" skills for AI agents",
-      "url": "https://news.ycombinator.com/item?id=50787103"
-    },
-    {
-      "categories": [
-        "evaluation"
-      ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50786545",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://hubspot.engineering/blog/evaluating-llms-in-a-live-crm/",
-      "published_at": "2026-12-06T19:01:48+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: LLM evaluation"
-      ],
-      "source": "Hacker News",
-      "source_id": "50786545",
-      "summary": "Public Hacker News discussion linking to hubspot.engineering.",
-      "title": "Evaluating LLMs in a Live CRM",
-      "url": "https://news.ycombinator.com/item?id=50786545"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-13T03:17:45.630358+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50781708",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://ekamyth.ai/docs/get-started",
-      "published_at": "2026-12-06T07:14:13+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50781708",
-      "summary": "Public Hacker News discussion linking to ekamyth.ai.",
-      "title": "Upto 5x verified outcomes vs. plain Claude Code – SWE Benchmark Verified",
-      "url": "https://news.ycombinator.com/item?id=50781708"
     }
   ],
   "producer": "benchmark-social-signal",
