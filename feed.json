@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T08:56:09.952938+00:00",
+  "generated_at": "2026-12-16T05:13:50.095104+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 17,
+      "item_count": 18,
       "ok": true,
       "source": "Hacker News"
     }
@@ -11,9 +11,128 @@
   "observations": [
     {
       "categories": [
+        "evaluation"
+      ],
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50914557",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://aclanthology.org/2026.findings-emnlp.2161/",
+      "published_at": "2026-12-16T03:42:55+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: LLM evaluation"
+      ],
+      "source": "Hacker News",
+      "source_id": "50914557",
+      "summary": "Public Hacker News discussion linking to aclanthology.org.",
+      "title": "Rfcllm: Evaluating LLMs' Reasoning Ability of Network Protocol State Machines",
+      "url": "https://news.ycombinator.com/item?id=50914557"
+    },
+    {
+      "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50914197",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://osworld-v2.xlang.ai/",
+      "published_at": "2026-12-16T02:52:53+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50914197",
+      "summary": "Public Hacker News discussion linking to osworld-v2.xlang.ai.",
+      "title": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
+      "url": "https://news.ycombinator.com/item?id=50914197"
+    },
+    {
+      "categories": [
+        "evaluation"
+      ],
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50910377",
+      "metrics": {
+        "comments": 0.0,
+        "points": 3.0,
+        "submissions": 1.0
+      },
+      "published_at": "2026-12-15T20:37:02+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50910377",
+      "summary": "Public discussion submitted to Hacker News.",
+      "title": "Manifest – The company for eval-driven development",
+      "url": "https://news.ycombinator.com/item?id=50910377"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50907689",
+      "metrics": {
+        "comments": 1.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://twitter.com/cliffweitzman/status/2132875837326205260",
+      "published_at": "2026-12-15T17:20:10+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50907689",
+      "summary": "Public Hacker News discussion linking to twitter.com.",
+      "title": "Benchmarking AI agents vs. a human ad team on real Meta ads, with real money",
+      "url": "https://news.ycombinator.com/item?id=50907689"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50907484",
+      "metrics": {
+        "comments": 0.0,
+        "points": 3.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://codeballads.studio/mandelbench/",
+      "published_at": "2026-12-15T17:05:56+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50907484",
+      "summary": "Public Hacker News discussion linking to codeballads.studio.",
+      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
+      "url": "https://news.ycombinator.com/item?id=50907484"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50899439",
       "metrics": {
@@ -37,30 +156,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50894632",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "published_at": "2026-12-14T18:39:59+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50894632",
-      "summary": "Public discussion submitted to Hacker News.",
-      "title": "Ask HN: How would you build a technical benchmark for your product?",
-      "url": "https://news.ycombinator.com/item?id=50894632"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50891424",
       "metrics": {
@@ -84,7 +180,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50880068",
       "metrics": {
@@ -108,7 +204,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50864361",
       "metrics": {
@@ -131,7 +227,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50855199",
       "metrics": {
@@ -155,7 +251,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50854359",
       "metrics": {
@@ -179,7 +275,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840628",
       "metrics": {
@@ -202,7 +298,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840579",
       "metrics": {
@@ -226,7 +322,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50837255",
       "metrics": {
@@ -250,7 +346,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50833695",
       "metrics": {
@@ -274,7 +370,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50832927",
       "metrics": {
@@ -296,9 +392,33 @@
     },
     {
       "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50820816",
+      "metrics": {
+        "comments": 1.0,
+        "points": 4.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "published_at": "2026-12-09T10:22:03+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50820816",
+      "summary": "Public Hacker News discussion linking to www.theregister.com.",
+      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+      "url": "https://news.ycombinator.com/item?id=50820816"
+    },
+    {
+      "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
+      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50819414",
       "metrics": {
@@ -317,115 +437,6 @@
       "summary": "Public Hacker News discussion linking to www.micro1.ai.",
       "title": "RealWorkDecision: Evaluating AI models' ability in real-world workplace settings",
       "url": "https://news.ycombinator.com/item?id=50819414"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50810149",
-      "metrics": {
-        "comments": 2.0,
-        "points": 12.0,
-        "submissions": 2.0
-      },
-      "primary_artifact_url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-      "published_at": "2026-12-08T16:08:01+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark",
-        "Clustered 2 public submissions with the same normalized title"
-      ],
-      "source": "Hacker News",
-      "source_id": "50810149",
-      "summary": "Public Hacker News discussion linking to www.theregister.com.",
-      "supporting_observations": [
-        {
-          "metrics": {
-            "comments": 1.0,
-            "points": 4.0
-          },
-          "primary_artifact_url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-          "published_at": "2026-12-09T10:22:03+00:00",
-          "source_id": "50820816",
-          "url": "https://news.ycombinator.com/item?id=50820816"
-        }
-      ],
-      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
-      "url": "https://news.ycombinator.com/item?id=50810149"
-    },
-    {
-      "categories": [
-        "benchmark",
-        "dataset"
-      ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50808656",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://huggingface.co/datasets/Ricuicui/local-ai-benchmark",
-      "published_at": "2026-12-08T14:18:32+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50808656",
-      "summary": "Public Hacker News discussion linking to huggingface.co.",
-      "title": "Datasets: Ricuicui / Local-AI-Benchmark",
-      "url": "https://news.ycombinator.com/item?id=50808656"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50808419",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://vincenzoiozzo.com/blog/artex-harness-vs-model",
-      "published_at": "2026-12-08T14:02:13+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50808419",
-      "summary": "Public Hacker News discussion linking to vincenzoiozzo.com.",
-      "title": "Benchmarking AI pentesting: ARTEX vs. a 450-line Python script",
-      "url": "https://news.ycombinator.com/item?id=50808419"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-15T08:56:09.952938+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50807491",
-      "metrics": {
-        "comments": 1.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "published_at": "2026-12-08T12:46:10+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: LLM evaluation"
-      ],
-      "source": "Hacker News",
-      "source_id": "50807491",
-      "summary": "Public discussion submitted to Hacker News.",
-      "title": "Ask HN: How can new LLM benchmarks be funded?",
-      "url": "https://news.ycombinator.com/item?id=50807491"
     }
   ],
   "producer": "benchmark-social-signal",
