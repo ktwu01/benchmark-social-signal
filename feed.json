@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:13:50.095104+00:00",
+  "generated_at": "2026-12-16T20:25:12.606872+00:00",
   "health": [
     {
       "error": null,
@@ -11,9 +11,57 @@
   "observations": [
     {
       "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50922254",
+      "metrics": {
+        "comments": 54.0,
+        "points": 159.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "published_at": "2026-12-16T16:53:55+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50922254",
+      "summary": "Public Hacker News discussion linking to www.requesty.ai.",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://news.ycombinator.com/item?id=50922254"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50921536",
+      "metrics": {
+        "comments": 1.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash",
+      "published_at": "2026-12-16T16:02:43+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50921536",
+      "summary": "Public Hacker News discussion linking to artificialanalysis.ai.",
+      "title": "DeepSeek v4.1 Flash 1214 Benchmarks Up on Artifical Analysis",
+      "url": "https://news.ycombinator.com/item?id=50921536"
+    },
+    {
+      "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914557",
       "metrics": {
@@ -37,7 +85,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914197",
       "metrics": {
@@ -61,7 +109,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50910377",
       "metrics": {
@@ -84,7 +132,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907689",
       "metrics": {
@@ -108,12 +156,12 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907484",
       "metrics": {
         "comments": 0.0,
-        "points": 3.0,
+        "points": 4.0,
         "submissions": 1.0
       },
       "primary_artifact_url": "https://codeballads.studio/mandelbench/",
@@ -132,7 +180,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50899439",
       "metrics": {
@@ -156,7 +204,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50891424",
       "metrics": {
@@ -180,7 +228,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50880068",
       "metrics": {
@@ -204,7 +252,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50864361",
       "metrics": {
@@ -227,7 +275,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50855199",
       "metrics": {
@@ -251,7 +299,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50854359",
       "metrics": {
@@ -275,7 +323,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840628",
       "metrics": {
@@ -298,7 +346,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50840579",
       "metrics": {
@@ -322,7 +370,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50837255",
       "metrics": {
@@ -346,7 +394,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50833695",
       "metrics": {
@@ -370,7 +418,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
+      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50832927",
       "metrics": {
@@ -389,54 +437,6 @@
       "summary": "Public Hacker News discussion linking to github.com.",
       "title": "Show HN: Benchmarking six Java AI agent libs on scripted local server",
       "url": "https://news.ycombinator.com/item?id=50832927"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50820816",
-      "metrics": {
-        "comments": 1.0,
-        "points": 4.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
-      "published_at": "2026-12-09T10:22:03+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50820816",
-      "summary": "Public Hacker News discussion linking to www.theregister.com.",
-      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
-      "url": "https://news.ycombinator.com/item?id=50820816"
-    },
-    {
-      "categories": [
-        "evaluation"
-      ],
-      "discovered_at": "2026-12-16T05:13:50.095104+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50819414",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://www.micro1.ai/benchmarks/real-work-decision",
-      "published_at": "2026-12-09T07:06:43+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50819414",
-      "summary": "Public Hacker News discussion linking to www.micro1.ai.",
-      "title": "RealWorkDecision: Evaluating AI models' ability in real-world workplace settings",
-      "url": "https://news.ycombinator.com/item?id=50819414"
     }
   ],
   "producer": "benchmark-social-signal",
