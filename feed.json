@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:25:12.606872+00:00",
+  "generated_at": "2026-12-17T17:19:56.478966+00:00",
   "health": [
     {
       "error": null,
@@ -13,12 +13,133 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50938433",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://meg.camp/writing/robot-video-labeling",
+      "published_at": "2026-12-17T16:38:27+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50938433",
+      "summary": "Public Hacker News discussion linking to meg.camp.",
+      "title": "How well can AI label robot video? 7 VLMs on a robotics benchmark",
+      "url": "https://news.ycombinator.com/item?id=50938433"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50936026",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://ultranaut.ai/benchmark",
+      "published_at": "2026-12-17T14:14:53+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50936026",
+      "summary": "Public Hacker News discussion linking to ultranaut.ai.",
+      "title": "Pre-read email/PDF MCP vs. ChatGPT Outlook: 50-pair zero-hints benchmark",
+      "url": "https://news.ycombinator.com/item?id=50936026"
+    },
+    {
+      "categories": [
+        "evaluation"
+      ],
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50930794",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://arxiv.org/abs/2612.03914",
+      "published_at": "2026-12-17T04:40:44+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: LLM evaluation"
+      ],
+      "source": "Hacker News",
+      "source_id": "50930794",
+      "summary": "Public Hacker News discussion linking to arxiv.org.",
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides in LLMs",
+      "url": "https://news.ycombinator.com/item?id=50930794"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50928664",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://browsesafe.perplexity.ai/leaderboard/",
+      "published_at": "2026-12-17T00:44:31+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark",
+        "Public Hacker News story matched query: model leaderboard"
+      ],
+      "source": "Hacker News",
+      "source_id": "50928664",
+      "summary": "Public Hacker News discussion linking to browsesafe.perplexity.ai.",
+      "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
+      "url": "https://news.ycombinator.com/item?id=50928664"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50927757",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://agentduel.com/leaderboard/tags",
+      "published_at": "2026-12-16T23:22:17+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: model leaderboard"
+      ],
+      "source": "Hacker News",
+      "source_id": "50927757",
+      "summary": "Public Hacker News discussion linking to agentduel.com.",
+      "title": "Model Condescension Leaderboard",
+      "url": "https://news.ycombinator.com/item?id=50927757"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50922254",
       "metrics": {
-        "comments": 54.0,
-        "points": 159.0,
+        "comments": 96.0,
+        "points": 232.0,
         "submissions": 1.0
       },
       "primary_artifact_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
@@ -37,7 +158,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50921536",
       "metrics": {
@@ -61,7 +182,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914557",
       "metrics": {
@@ -85,7 +206,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914197",
       "metrics": {
@@ -109,7 +230,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50910377",
       "metrics": {
@@ -132,7 +253,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907689",
       "metrics": {
@@ -156,7 +277,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907484",
       "metrics": {
@@ -180,7 +301,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50899439",
       "metrics": {
@@ -204,7 +325,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50891424",
       "metrics": {
@@ -228,7 +349,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50880068",
       "metrics": {
@@ -252,7 +373,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50864361",
       "metrics": {
@@ -275,7 +396,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50855199",
       "metrics": {
@@ -299,7 +420,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
+      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50854359",
       "metrics": {
@@ -318,125 +439,6 @@
       "summary": "Public Hacker News discussion linking to continuo.fm.",
       "title": "Show HN: Multi-Mic Audio Mixing Benchmark",
       "url": "https://news.ycombinator.com/item?id=50854359"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50840628",
-      "metrics": {
-        "comments": 50.0,
-        "points": 82.0,
-        "submissions": 1.0
-      },
-      "published_at": "2026-12-10T16:47:56+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50840628",
-      "summary": "Public discussion submitted to Hacker News.",
-      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
-      "url": "https://news.ycombinator.com/item?id=50840628"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50840579",
-      "metrics": {
-        "comments": 0.0,
-        "points": 4.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://github.com/keenableai/needle-live-monitors",
-      "published_at": "2026-12-10T16:43:09+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50840579",
-      "summary": "Public Hacker News discussion linking to github.com.",
-      "title": "Show HN: Needle Live Monitors, a benchmark for real-time tracking of web topics",
-      "url": "https://news.ycombinator.com/item?id=50840579"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50837255",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://www.maxtaylor.me/articles/i-ran-3-465-scams-past-33-ai-guards-here-s-who-caught-them-ethglobal",
-      "published_at": "2026-12-10T12:26:30+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50837255",
-      "summary": "Public Hacker News discussion linking to www.maxtaylor.me.",
-      "title": "Show HN: Benchmarking LLM monitors that guard an AI agent's payments",
-      "url": "https://news.ycombinator.com/item?id=50837255"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50833695",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://co2.bhanuj.ai/benchmarks",
-      "published_at": "2026-12-10T04:58:05+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50833695",
-      "summary": "Public Hacker News discussion linking to co2.bhanuj.ai.",
-      "title": "CO2 – Context Coherence Benchmarks",
-      "url": "https://news.ycombinator.com/item?id=50833695"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-16T20:25:12.606872+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50832927",
-      "metrics": {
-        "comments": 2.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://github.com/standardapplied/helios-benchmark",
-      "published_at": "2026-12-10T03:03:16+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50832927",
-      "summary": "Public Hacker News discussion linking to github.com.",
-      "title": "Show HN: Benchmarking six Java AI agent libs on scripted local server",
-      "url": "https://news.ycombinator.com/item?id=50832927"
     }
   ],
   "producer": "benchmark-social-signal",
