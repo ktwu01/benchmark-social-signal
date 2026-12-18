@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T17:19:56.478966+00:00",
+  "generated_at": "2026-12-18T16:55:31.633917+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 18,
+      "item_count": 19,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,79 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50952592",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://devin.ai/blog/neon-vs-opus",
+      "published_at": "2026-12-18T15:16:34+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50952592",
+      "summary": "Public Hacker News discussion linking to devin.ai.",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://news.ycombinator.com/item?id=50952592"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50948647",
+      "metrics": {
+        "comments": 135.0,
+        "points": 322.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://hamel.dev/blog/posts/benchmarks/",
+      "published_at": "2026-12-18T08:44:07+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50948647",
+      "summary": "Public Hacker News discussion linking to hamel.dev.",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://news.ycombinator.com/item?id=50948647"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50947967",
+      "metrics": {
+        "comments": 1.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://pcie16.com/",
+      "published_at": "2026-12-18T07:11:59+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50947967",
+      "summary": "Public Hacker News discussion linking to pcie16.com.",
+      "title": "Pcie16.com – Dual GPU AI Benchmarks",
+      "url": "https://news.ycombinator.com/item?id=50947967"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50938433",
       "metrics": {
@@ -37,7 +109,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50936026",
       "metrics": {
@@ -61,7 +133,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50930794",
       "metrics": {
@@ -85,7 +157,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50928664",
       "metrics": {
@@ -97,8 +169,7 @@
       "published_at": "2026-12-17T00:44:31+00:00",
       "rationale": [
         "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark",
-        "Public Hacker News story matched query: model leaderboard"
+        "Public Hacker News story matched query: AI benchmark"
       ],
       "source": "Hacker News",
       "source_id": "50928664",
@@ -110,7 +181,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50927757",
       "metrics": {
@@ -134,12 +205,12 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50922254",
       "metrics": {
-        "comments": 96.0,
-        "points": 232.0,
+        "comments": 99.0,
+        "points": 238.0,
         "submissions": 1.0
       },
       "primary_artifact_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
@@ -158,7 +229,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50921536",
       "metrics": {
@@ -182,7 +253,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914557",
       "metrics": {
@@ -206,7 +277,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914197",
       "metrics": {
@@ -230,7 +301,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50910377",
       "metrics": {
@@ -253,7 +324,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907689",
       "metrics": {
@@ -277,7 +348,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907484",
       "metrics": {
@@ -301,7 +372,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50899439",
       "metrics": {
@@ -325,7 +396,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50891424",
       "metrics": {
@@ -349,7 +420,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50880068",
       "metrics": {
@@ -373,7 +444,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
+      "discovered_at": "2026-12-18T16:55:31.633917+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50864361",
       "metrics": {
@@ -391,54 +462,6 @@
       "summary": "Public discussion submitted to Hacker News.",
       "title": "One-shot fifteen minute game creation as an AI benchmark",
       "url": "https://news.ycombinator.com/item?id=50864361"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50855199",
-      "metrics": {
-        "comments": 1.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://benchy.lat/",
-      "published_at": "2026-12-11T16:23:26+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50855199",
-      "summary": "Public Hacker News discussion linking to benchy.lat.",
-      "title": "A semantic language and execution engine for creating AI-benchmarks",
-      "url": "https://news.ycombinator.com/item?id=50855199"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-17T17:19:56.478966+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50854359",
-      "metrics": {
-        "comments": 5.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://continuo.fm/benchmark/",
-      "published_at": "2026-12-11T15:26:21+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50854359",
-      "summary": "Public Hacker News discussion linking to continuo.fm.",
-      "title": "Show HN: Multi-Mic Audio Mixing Benchmark",
-      "url": "https://news.ycombinator.com/item?id=50854359"
     }
   ],
   "producer": "benchmark-social-signal",
