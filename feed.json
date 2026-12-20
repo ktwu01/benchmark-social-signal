@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T16:02:32.888680+00:00",
+  "generated_at": "2026-12-20T16:19:41.927252+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 21,
+      "item_count": 22,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,30 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50976597",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "published_at": "2026-12-20T13:17:03+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: model leaderboard"
+      ],
+      "source": "Hacker News",
+      "source_id": "50976597",
+      "summary": "Public discussion submitted to Hacker News.",
+      "title": "Ask HN: Whats the best image model, based on your experience, not leaderboards?",
+      "url": "https://news.ycombinator.com/item?id=50976597"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50965134",
       "metrics": {
@@ -37,7 +60,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50960999",
       "metrics": {
@@ -61,7 +84,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50955089",
       "metrics": {
@@ -85,7 +108,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50952592",
       "metrics": {
@@ -109,12 +132,12 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50948647",
       "metrics": {
-        "comments": 189.0,
-        "points": 536.0,
+        "comments": 194.0,
+        "points": 550.0,
         "submissions": 1.0
       },
       "primary_artifact_url": "https://hamel.dev/blog/posts/benchmarks/",
@@ -133,7 +156,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50947967",
       "metrics": {
@@ -157,7 +180,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50938433",
       "metrics": {
@@ -181,7 +204,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50936026",
       "metrics": {
@@ -205,7 +228,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50930794",
       "metrics": {
@@ -229,7 +252,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50928664",
       "metrics": {
@@ -253,7 +276,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50927757",
       "metrics": {
@@ -277,7 +300,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50922254",
       "metrics": {
@@ -301,7 +324,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50921536",
       "metrics": {
@@ -325,7 +348,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914557",
       "metrics": {
@@ -349,7 +372,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914197",
       "metrics": {
@@ -373,7 +396,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50910377",
       "metrics": {
@@ -396,7 +419,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907689",
       "metrics": {
@@ -420,7 +443,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50907484",
       "metrics": {
@@ -444,7 +467,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50899439",
       "metrics": {
@@ -468,7 +491,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50891424",
       "metrics": {
@@ -492,7 +515,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-19T16:02:32.888680+00:00",
+      "discovered_at": "2026-12-20T16:19:41.927252+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50880068",
       "metrics": {
