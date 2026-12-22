@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T20:27:16.411207+00:00",
+  "generated_at": "2026-12-22T18:16:22.199548+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 23,
+      "item_count": 22,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,56 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50998737",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://tightbound.ai/research/mk10/",
+      "published_at": "2026-12-21T22:50:32+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "50998737",
+      "summary": "Public Hacker News discussion linking to tightbound.ai.",
+      "title": "Solving a 1993 open job-shop scheduling benchmark (mk10) to exact optimality",
+      "url": "https://news.ycombinator.com/item?id=50998737"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:50997946",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://orridian.github.io/osel/docs/leaderboard-ties/",
+      "published_at": "2026-12-21T21:46:36+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark",
+        "Public Hacker News story matched query: model leaderboard"
+      ],
+      "source": "Hacker News",
+      "source_id": "50997946",
+      "summary": "Public Hacker News discussion linking to orridian.github.io.",
+      "title": "The #1 model is statistically tied with another on 14 of 27 AI benchmarks",
+      "url": "https://news.ycombinator.com/item?id=50997946"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50992898",
       "metrics": {
@@ -37,7 +86,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50984258",
       "metrics": {
@@ -61,7 +110,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50982108",
       "metrics": {
@@ -85,7 +134,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50976597",
       "metrics": {
@@ -108,7 +157,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50965134",
       "metrics": {
@@ -132,7 +181,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50960999",
       "metrics": {
@@ -156,7 +205,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50955089",
       "metrics": {
@@ -180,7 +229,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50952592",
       "metrics": {
@@ -204,7 +253,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50948647",
       "metrics": {
@@ -228,7 +277,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50947967",
       "metrics": {
@@ -252,7 +301,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50938433",
       "metrics": {
@@ -276,7 +325,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50936026",
       "metrics": {
@@ -300,7 +349,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50930794",
       "metrics": {
@@ -324,7 +373,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50928664",
       "metrics": {
@@ -348,7 +397,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50927757",
       "metrics": {
@@ -372,7 +421,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50922254",
       "metrics": {
@@ -396,7 +445,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50921536",
       "metrics": {
@@ -420,7 +469,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914557",
       "metrics": {
@@ -444,7 +493,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50914197",
       "metrics": {
@@ -468,7 +517,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
+      "discovered_at": "2026-12-22T18:16:22.199548+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50910377",
       "metrics": {
@@ -486,78 +535,6 @@
       "summary": "Public discussion submitted to Hacker News.",
       "title": "Manifest – The company for eval-driven development",
       "url": "https://news.ycombinator.com/item?id=50910377"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50907689",
-      "metrics": {
-        "comments": 1.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://twitter.com/cliffweitzman/status/2132875837326205260",
-      "published_at": "2026-12-15T17:20:10+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50907689",
-      "summary": "Public Hacker News discussion linking to twitter.com.",
-      "title": "Benchmarking AI agents vs. a human ad team on real Meta ads, with real money",
-      "url": "https://news.ycombinator.com/item?id=50907689"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50907484",
-      "metrics": {
-        "comments": 0.0,
-        "points": 4.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://codeballads.studio/mandelbench/",
-      "published_at": "2026-12-15T17:05:56+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50907484",
-      "summary": "Public Hacker News discussion linking to codeballads.studio.",
-      "title": "Show HN: Python, NumPy, C++/WASM, SIMD, GPU in one editable browser benchmark",
-      "url": "https://news.ycombinator.com/item?id=50907484"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-21T20:27:16.411207+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50899439",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://rsi-exam.ai/",
-      "published_at": "2026-12-15T00:44:52+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50899439",
-      "summary": "Public Hacker News discussion linking to rsi-exam.ai.",
-      "title": "RSI-Exam 1.0 Benchmarking Recursive Self-Improvement Through Executable Research",
-      "url": "https://news.ycombinator.com/item?id=50899439"
     }
   ],
   "producer": "benchmark-social-signal",
