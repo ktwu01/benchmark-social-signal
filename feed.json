@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T18:13:02.404362+00:00",
+  "generated_at": "2026-12-24T17:56:04.215794+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 19,
+      "item_count": 17,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,115 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51030851",
+      "metrics": {
+        "comments": 170.0,
+        "points": 478.0,
+        "submissions": 2.0
+      },
+      "primary_artifact_url": "https://devin.ai/blog/neon-vs-opus",
+      "published_at": "2026-12-23T23:51:07+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark",
+        "Clustered 2 public submissions with the same normalized title"
+      ],
+      "source": "Hacker News",
+      "source_id": "51030851",
+      "summary": "Public Hacker News discussion linking to devin.ai.",
+      "supporting_observations": [
+        {
+          "metrics": {
+            "comments": 0.0,
+            "points": 1.0
+          },
+          "primary_artifact_url": "https://devin.ai/blog/neon-vs-opus",
+          "published_at": "2026-12-18T15:16:34+00:00",
+          "source_id": "50952592",
+          "url": "https://news.ycombinator.com/item?id=50952592"
+        }
+      ],
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://news.ycombinator.com/item?id=51030851"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51030835",
+      "metrics": {
+        "comments": 1.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://fidian.ai/research/the-goodhart-mirage/",
+      "published_at": "2026-12-23T23:49:28+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51030835",
+      "summary": "Public Hacker News discussion linking to fidian.ai.",
+      "title": "The Goodhart mirage: How frontier benchmarks distort rankings",
+      "url": "https://news.ycombinator.com/item?id=51030835"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51028572",
+      "metrics": {
+        "comments": 0.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "published_at": "2026-12-23T20:37:15+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51028572",
+      "summary": "Public discussion submitted to Hacker News.",
+      "title": "AI Benchmarking \"@Home\" ?",
+      "url": "https://news.ycombinator.com/item?id=51028572"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51027653",
+      "metrics": {
+        "comments": 1.0,
+        "points": 2.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://goodstartlabs.com/benchmarks/good-game-skills",
+      "published_at": "2026-12-23T19:21:42+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51027653",
+      "summary": "Public Hacker News discussion linking to goodstartlabs.com.",
+      "title": "Good Game Skills – AI and Games Benchmark",
+      "url": "https://news.ycombinator.com/item?id=51027653"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51021837",
       "metrics": {
@@ -37,7 +145,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51015097",
       "metrics": {
@@ -61,7 +169,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50998737",
       "metrics": {
@@ -85,7 +193,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50997946",
       "metrics": {
@@ -110,7 +218,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50992898",
       "metrics": {
@@ -134,7 +242,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50984258",
       "metrics": {
@@ -158,7 +266,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50982108",
       "metrics": {
@@ -182,7 +290,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50976597",
       "metrics": {
@@ -205,7 +313,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50965134",
       "metrics": {
@@ -229,7 +337,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50960999",
       "metrics": {
@@ -253,7 +361,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50955089",
       "metrics": {
@@ -277,31 +385,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50952592",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://devin.ai/blog/neon-vs-opus",
-      "published_at": "2026-12-18T15:16:34+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50952592",
-      "summary": "Public Hacker News discussion linking to devin.ai.",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://news.ycombinator.com/item?id=50952592"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50948647",
       "metrics": {
@@ -325,7 +409,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
+      "discovered_at": "2026-12-24T17:56:04.215794+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50947967",
       "metrics": {
@@ -344,126 +428,6 @@
       "summary": "Public Hacker News discussion linking to pcie16.com.",
       "title": "Pcie16.com – Dual GPU AI Benchmarks",
       "url": "https://news.ycombinator.com/item?id=50947967"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50938433",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://meg.camp/writing/robot-video-labeling",
-      "published_at": "2026-12-17T16:38:27+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50938433",
-      "summary": "Public Hacker News discussion linking to meg.camp.",
-      "title": "How well can AI label robot video? 7 VLMs on a robotics benchmark",
-      "url": "https://news.ycombinator.com/item?id=50938433"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50936026",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://ultranaut.ai/benchmark",
-      "published_at": "2026-12-17T14:14:53+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50936026",
-      "summary": "Public Hacker News discussion linking to ultranaut.ai.",
-      "title": "Pre-read email/PDF MCP vs. ChatGPT Outlook: 50-pair zero-hints benchmark",
-      "url": "https://news.ycombinator.com/item?id=50936026"
-    },
-    {
-      "categories": [
-        "evaluation"
-      ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50930794",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://arxiv.org/abs/2612.03914",
-      "published_at": "2026-12-17T04:40:44+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: LLM evaluation"
-      ],
-      "source": "Hacker News",
-      "source_id": "50930794",
-      "summary": "Public Hacker News discussion linking to arxiv.org.",
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides in LLMs",
-      "url": "https://news.ycombinator.com/item?id=50930794"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50928664",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://browsesafe.perplexity.ai/leaderboard/",
-      "published_at": "2026-12-17T00:44:31+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50928664",
-      "summary": "Public Hacker News discussion linking to browsesafe.perplexity.ai.",
-      "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
-      "url": "https://news.ycombinator.com/item?id=50928664"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-23T18:13:02.404362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50927757",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://agentduel.com/leaderboard/tags",
-      "published_at": "2026-12-16T23:22:17+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: model leaderboard"
-      ],
-      "source": "Hacker News",
-      "source_id": "50927757",
-      "summary": "Public Hacker News discussion linking to agentduel.com.",
-      "title": "Model Condescension Leaderboard",
-      "url": "https://news.ycombinator.com/item?id=50927757"
     }
   ],
   "producer": "benchmark-social-signal",
