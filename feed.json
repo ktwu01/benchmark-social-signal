@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T17:56:07.979215+00:00",
+  "generated_at": "2026-12-26T16:58:32.323812+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 16,
+      "item_count": 14,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,31 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51055909",
+      "metrics": {
+        "comments": 0.0,
+        "points": 3.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://judi.systems/shirei/blog/gui-agent-benchmark-2026-12-26/",
+      "published_at": "2026-12-26T00:59:14+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51055909",
+      "summary": "Public Hacker News discussion linking to judi.systems.",
+      "title": "Benchmarking 6 GUI Frameworks for AI Coding Agents",
+      "url": "https://news.ycombinator.com/item?id=51055909"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51045687",
       "metrics": {
@@ -37,12 +61,12 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51030851",
       "metrics": {
-        "comments": 202.0,
-        "points": 555.0,
+        "comments": 208.0,
+        "points": 568.0,
         "submissions": 1.0
       },
       "primary_artifact_url": "https://devin.ai/blog/neon-vs-opus",
@@ -61,7 +85,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51030835",
       "metrics": {
@@ -85,7 +109,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51028572",
       "metrics": {
@@ -108,7 +132,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51027653",
       "metrics": {
@@ -132,7 +156,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51021837",
       "metrics": {
@@ -156,7 +180,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51015097",
       "metrics": {
@@ -180,7 +204,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50998737",
       "metrics": {
@@ -204,7 +228,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50997946",
       "metrics": {
@@ -229,7 +253,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50992898",
       "metrics": {
@@ -253,7 +277,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50984258",
       "metrics": {
@@ -277,7 +301,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50982108",
       "metrics": {
@@ -301,7 +325,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
+      "discovered_at": "2026-12-26T16:58:32.323812+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50976597",
       "metrics": {
@@ -319,78 +343,6 @@
       "summary": "Public discussion submitted to Hacker News.",
       "title": "Ask HN: Whats the best image model, based on your experience, not leaderboards?",
       "url": "https://news.ycombinator.com/item?id=50976597"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50965134",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://srebattle.com/",
-      "published_at": "2026-12-19T14:12:08+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50965134",
-      "summary": "Public Hacker News discussion linking to srebattle.com.",
-      "title": "SRE Battle: a benchmark that pits AI models against Linux/DevOps/SRE challenges",
-      "url": "https://news.ycombinator.com/item?id=50965134"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50960999",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://btob-gogo.com/charges",
-      "published_at": "2026-12-19T03:17:09+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50960999",
-      "summary": "Public Hacker News discussion linking to btob-gogo.com.",
-      "title": "Show HN: Ocean freight benchmarks, 30-port THC and demurrage data (no signup)",
-      "url": "https://news.ycombinator.com/item?id=50960999"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-25T17:56:07.979215+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50955089",
-      "metrics": {
-        "comments": 2.0,
-        "points": 8.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://www.ocrarena.ai",
-      "published_at": "2026-12-18T18:11:44+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50955089",
-      "summary": "Public Hacker News discussion linking to www.ocrarena.ai.",
-      "title": "Show HN: OCR Arena, the fastest way to benchmark OCR",
-      "url": "https://news.ycombinator.com/item?id=50955089"
     }
   ],
   "producer": "benchmark-social-signal",
