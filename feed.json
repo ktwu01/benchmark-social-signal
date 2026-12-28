@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T17:30:08.996790+00:00",
+  "generated_at": "2026-12-28T21:41:36.879184+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 13,
+      "item_count": 12,
       "ok": true,
       "source": "Hacker News"
     }
@@ -11,9 +11,33 @@
   "observations": [
     {
       "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51085020",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://autosheet.com/benchmark",
+      "published_at": "2026-12-28T10:18:18+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51085020",
+      "summary": "Public Hacker News discussion linking to autosheet.com.",
+      "title": "AutosheetBench: Benchmarking Excel and Google Sheets AI",
+      "url": "https://news.ycombinator.com/item?id=51085020"
+    },
+    {
+      "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51063915",
       "metrics": {
@@ -37,7 +61,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51055909",
       "metrics": {
@@ -61,7 +85,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51045687",
       "metrics": {
@@ -85,12 +109,12 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51030851",
       "metrics": {
-        "comments": 210.0,
-        "points": 571.0,
+        "comments": 213.0,
+        "points": 572.0,
         "submissions": 1.0
       },
       "primary_artifact_url": "https://devin.ai/blog/neon-vs-opus",
@@ -109,7 +133,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51030835",
       "metrics": {
@@ -133,7 +157,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51028572",
       "metrics": {
@@ -156,7 +180,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51027653",
       "metrics": {
@@ -180,7 +204,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51021837",
       "metrics": {
@@ -202,9 +226,33 @@
     },
     {
       "categories": [
+        "evaluation"
+      ],
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51015097",
+      "metrics": {
+        "comments": 1.0,
+        "points": 20.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://arxiv.org/abs/2612.03914",
+      "published_at": "2026-12-22T22:41:02+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: LLM evaluation"
+      ],
+      "source": "Hacker News",
+      "source_id": "51015097",
+      "summary": "Public Hacker News discussion linking to arxiv.org.",
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "url": "https://news.ycombinator.com/item?id=51015097"
+    },
+    {
+      "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50998737",
       "metrics": {
@@ -228,7 +276,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
+      "discovered_at": "2026-12-28T21:41:36.879184+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:50997946",
       "metrics": {
@@ -248,78 +296,6 @@
       "summary": "Public Hacker News discussion linking to orridian.github.io.",
       "title": "The #1 model is statistically tied with another on 14 of 27 AI benchmarks",
       "url": "https://news.ycombinator.com/item?id=50997946"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50992898",
-      "metrics": {
-        "comments": 0.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://sovereignops.ca/safety-benchmark",
-      "published_at": "2026-12-21T16:30:51+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50992898",
-      "summary": "Public Hacker News discussion linking to sovereignops.ca.",
-      "title": "Deterministic 5.83MB Rust firewall for AI agents (2.87ms, 176-run benchmark)",
-      "url": "https://news.ycombinator.com/item?id=50992898"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50984258",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://sillybench.com/",
-      "published_at": "2026-12-21T02:00:54+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50984258",
-      "summary": "Public Hacker News discussion linking to sillybench.com.",
-      "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
-      "url": "https://news.ycombinator.com/item?id=50984258"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-27T17:30:08.996790+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:50982108",
-      "metrics": {
-        "comments": 0.0,
-        "points": 2.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://www.rattleproof.ai/",
-      "published_at": "2026-12-20T21:41:18+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "50982108",
-      "summary": "Public Hacker News discussion linking to www.rattleproof.ai.",
-      "title": "RattleProof: Benchmarking Anthropic's Rattle and proving a policy gate",
-      "url": "https://news.ycombinator.com/item?id=50982108"
     }
   ],
   "producer": "benchmark-social-signal",
