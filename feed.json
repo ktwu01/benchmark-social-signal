@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T19:08:34.419362+00:00",
+  "generated_at": "2026-12-30T18:42:51.677320+00:00",
   "health": [
     {
       "error": null,
-      "item_count": 11,
+      "item_count": 13,
       "ok": true,
       "source": "Hacker News"
     }
@@ -13,7 +13,105 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51119271",
+      "metrics": {
+        "comments": 0.0,
+        "points": 3.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://github.com/gainflow-ai/real-web-browser-benchmark",
+      "published_at": "2026-12-30T14:27:51+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51119271",
+      "summary": "Public Hacker News discussion linking to github.com.",
+      "title": "Benchmarking Kitesurf, Lightpanda, Moli, Obscura, Blood, and Chrome on Live Web",
+      "url": "https://news.ycombinator.com/item?id=51119271"
+    },
+    {
+      "categories": [
+        "benchmark",
+        "evaluation"
+      ],
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51112857",
+      "metrics": {
+        "comments": 0.0,
+        "points": 4.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://amit.ampup.ai/p/can-machines-write-jokes",
+      "published_at": "2026-12-30T01:15:06+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark",
+        "Public Hacker News story matched query: LLM evaluation"
+      ],
+      "source": "Hacker News",
+      "source_id": "51112857",
+      "summary": "Public Hacker News discussion linking to amit.ampup.ai.",
+      "title": "JokeBench – An open humor benchmark evaluating 6 LLMs on 904 jokes",
+      "url": "https://news.ycombinator.com/item?id=51112857"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51112785",
+      "metrics": {
+        "comments": 1.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://nuclearoption.ai",
+      "published_at": "2026-12-30T01:05:37+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51112785",
+      "summary": "Public Hacker News discussion linking to nuclearoption.ai.",
+      "title": "Zero-server BYOK workbench to benchmark LLMs on HFT C++23 and Versal FPGA RTL",
+      "url": "https://news.ycombinator.com/item?id=51112785"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
+      "event_kind": "discussed",
+      "id": "hacker-news:51108907",
+      "metrics": {
+        "comments": 0.0,
+        "points": 1.0,
+        "submissions": 1.0
+      },
+      "primary_artifact_url": "https://keln.ai/blog/ai-inference-provider-benchmark-2027",
+      "published_at": "2026-12-29T19:50:42+00:00",
+      "rationale": [
+        "Attention signal only; not scientific-quality evidence",
+        "Public Hacker News story matched query: AI benchmark"
+      ],
+      "source": "Hacker News",
+      "source_id": "51108907",
+      "summary": "Public Hacker News discussion linking to keln.ai.",
+      "title": "2027 AI Inference Benchmark: OpenRouter vs. Baseten, Modal, Cloudflare, Keln",
+      "url": "https://news.ycombinator.com/item?id=51108907"
+    },
+    {
+      "categories": [
+        "benchmark"
+      ],
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51099847",
       "metrics": {
@@ -37,7 +135,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51085020",
       "metrics": {
@@ -61,7 +159,7 @@
       "categories": [
         "evaluation"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51063915",
       "metrics": {
@@ -85,7 +183,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51055909",
       "metrics": {
@@ -109,7 +207,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51045687",
       "metrics": {
@@ -133,12 +231,12 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51030851",
       "metrics": {
         "comments": 213.0,
-        "points": 572.0,
+        "points": 574.0,
         "submissions": 1.0
       },
       "primary_artifact_url": "https://devin.ai/blog/neon-vs-opus",
@@ -157,7 +255,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51030835",
       "metrics": {
@@ -181,7 +279,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51028572",
       "metrics": {
@@ -204,7 +302,7 @@
       "categories": [
         "benchmark"
       ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
+      "discovered_at": "2026-12-30T18:42:51.677320+00:00",
       "event_kind": "discussed",
       "id": "hacker-news:51027653",
       "metrics": {
@@ -223,54 +321,6 @@
       "summary": "Public Hacker News discussion linking to goodstartlabs.com.",
       "title": "Good Game Skills – AI and Games Benchmark",
       "url": "https://news.ycombinator.com/item?id=51027653"
-    },
-    {
-      "categories": [
-        "benchmark"
-      ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:51021837",
-      "metrics": {
-        "comments": 1.0,
-        "points": 1.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://voice-ai-newsletter.krisp.ai/p/do-speech-to-text-benchmarks-agree",
-      "published_at": "2026-12-23T12:00:11+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: AI benchmark"
-      ],
-      "source": "Hacker News",
-      "source_id": "51021837",
-      "summary": "Public Hacker News discussion linking to voice-ai-newsletter.krisp.ai.",
-      "title": "Do STT benchmarks agree? We checked 12 of them",
-      "url": "https://news.ycombinator.com/item?id=51021837"
-    },
-    {
-      "categories": [
-        "evaluation"
-      ],
-      "discovered_at": "2026-12-29T19:08:34.419362+00:00",
-      "event_kind": "discussed",
-      "id": "hacker-news:51015097",
-      "metrics": {
-        "comments": 1.0,
-        "points": 20.0,
-        "submissions": 1.0
-      },
-      "primary_artifact_url": "https://arxiv.org/abs/2612.03914",
-      "published_at": "2026-12-22T22:41:02+00:00",
-      "rationale": [
-        "Attention signal only; not scientific-quality evidence",
-        "Public Hacker News story matched query: LLM evaluation"
-      ],
-      "source": "Hacker News",
-      "source_id": "51015097",
-      "summary": "Public Hacker News discussion linking to arxiv.org.",
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
-      "url": "https://news.ycombinator.com/item?id=51015097"
     }
   ],
   "producer": "benchmark-social-signal",
